@@ -1,0 +1,780 @@
+{
+  "RUN": "vtb53c63f9",
+  "devices": {
+    "mix": "vtb53c63f9-DM",
+    "norm": "vtb53c63f9-DN",
+    "other": "vtb53c63f9-DO",
+    "empty": "vtb53c63f9-DE"
+  },
+  "checks": [
+    {
+      "id": "AC-02",
+      "name": "no option: 200, 6 records equal to submitted reverse order",
+      "ok": true,
+      "detail": {
+        "count": 6
+      }
+    },
+    {
+      "id": "AC-02",
+      "name": "abnormalOnly=false identical to no option",
+      "ok": true
+    },
+    {
+      "id": "AC-02",
+      "name": "abnormalOnly=False identical to no option",
+      "ok": true
+    },
+    {
+      "id": "AC-02",
+      "name": "abnormalOnly=FALSE identical to no option",
+      "ok": true
+    },
+    {
+      "id": "AC-02",
+      "name": "abnormalOnly=fAlSe identical to no option",
+      "ok": true
+    },
+    {
+      "id": "AC-02/FR-015",
+      "name": "unknown param &foo=bar ignored",
+      "ok": true
+    },
+    {
+      "id": "AC-02/FR-015",
+      "name": "unknown param &conclusion=ABNORMAL ignored",
+      "ok": true
+    },
+    {
+      "id": "AC-02/FR-015",
+      "name": "unknown param &abnormalonly=true ignored",
+      "ok": true
+    },
+    {
+      "id": "AC-02/FR-015",
+      "name": "unknown param &AbnormalOnly=true ignored",
+      "ok": true
+    },
+    {
+      "id": "AC-01",
+      "name": "true: 200, exactly the 3 abnormal records, no NORMAL",
+      "ok": true,
+      "detail": {
+        "count": 3
+      }
+    },
+    {
+      "id": "AC-03",
+      "name": "true: order newest first & fields identical to no-option records",
+      "ok": true
+    },
+    {
+      "id": "AC-03/FR-004",
+      "name": "true: response structure {deviceId,records}",
+      "ok": true
+    },
+    {
+      "id": "AC-01/FR-002",
+      "name": "true: includes abnormal records from both stores S1 and S2",
+      "ok": true
+    },
+    {
+      "id": "AC-01/FR-009",
+      "name": "abnormalOnly=True identical to true",
+      "ok": true
+    },
+    {
+      "id": "AC-01/FR-009",
+      "name": "abnormalOnly=TRUE identical to true",
+      "ok": true
+    },
+    {
+      "id": "AC-01/FR-009",
+      "name": "abnormalOnly=tRuE identical to true",
+      "ok": true
+    },
+    {
+      "id": "AC-05",
+      "name": "true: no records of other devices (DO has 2 abnormal)",
+      "ok": true
+    },
+    {
+      "id": "AC-05",
+      "name": "other device true: only its own 2 abnormal",
+      "ok": true
+    },
+    {
+      "id": "AC-04",
+      "name": "only-normal device: 200 {deviceId, records:[]}",
+      "ok": true
+    },
+    {
+      "id": "AC-04",
+      "name": "control: only-normal device has 2 records without option",
+      "ok": true
+    },
+    {
+      "id": "AC-04",
+      "name": "never-recorded device: 200 {deviceId, records:[]}",
+      "ok": true
+    },
+    {
+      "id": "AC-06",
+      "name": "no token abnormalOnly=true -> 401, no records",
+      "ok": true,
+      "detail": {
+        "status": 401,
+        "body": {
+          "error": {
+            "code": "UNAUTHENTICATED",
+            "message": "未识别身份"
+          }
+        }
+      }
+    },
+    {
+      "id": "AC-06",
+      "name": "no token abnormalOnly=yes -> 401, no records",
+      "ok": true,
+      "detail": {
+        "status": 401,
+        "body": {
+          "error": {
+            "code": "UNAUTHENTICATED",
+            "message": "未识别身份"
+          }
+        }
+      }
+    },
+    {
+      "id": "AC-06",
+      "name": "no token abnormalOnly= -> 401, no records",
+      "ok": true,
+      "detail": {
+        "status": 401,
+        "body": {
+          "error": {
+            "code": "UNAUTHENTICATED",
+            "message": "未识别身份"
+          }
+        }
+      }
+    },
+    {
+      "id": "AC-06",
+      "name": "invalid token abnormalOnly=true -> 401, no records",
+      "ok": true,
+      "detail": {
+        "status": 401,
+        "body": {
+          "error": {
+            "code": "UNAUTHENTICATED",
+            "message": "未识别身份"
+          }
+        }
+      }
+    },
+    {
+      "id": "AC-06",
+      "name": "invalid token abnormalOnly=yes -> 401, no records",
+      "ok": true,
+      "detail": {
+        "status": 401,
+        "body": {
+          "error": {
+            "code": "UNAUTHENTICATED",
+            "message": "未识别身份"
+          }
+        }
+      }
+    },
+    {
+      "id": "AC-06",
+      "name": "invalid token abnormalOnly= -> 401, no records",
+      "ok": true,
+      "detail": {
+        "status": 401,
+        "body": {
+          "error": {
+            "code": "UNAUTHENTICATED",
+            "message": "未识别身份"
+          }
+        }
+      }
+    },
+    {
+      "id": "AC-06",
+      "name": "malformed token abnormalOnly=true -> 401, no records",
+      "ok": true,
+      "detail": {
+        "status": 401,
+        "body": {
+          "error": {
+            "code": "UNAUTHENTICATED",
+            "message": "未识别身份"
+          }
+        }
+      }
+    },
+    {
+      "id": "AC-06",
+      "name": "malformed token abnormalOnly=yes -> 401, no records",
+      "ok": true,
+      "detail": {
+        "status": 401,
+        "body": {
+          "error": {
+            "code": "UNAUTHENTICATED",
+            "message": "未识别身份"
+          }
+        }
+      }
+    },
+    {
+      "id": "AC-06",
+      "name": "malformed token abnormalOnly= -> 401, no records",
+      "ok": true,
+      "detail": {
+        "status": 401,
+        "body": {
+          "error": {
+            "code": "UNAUTHENTICATED",
+            "message": "未识别身份"
+          }
+        }
+      }
+    },
+    {
+      "id": "AC-06",
+      "name": "inspector token abnormalOnly=true -> 403, no records",
+      "ok": true,
+      "detail": {
+        "status": 403,
+        "body": {
+          "error": {
+            "code": "FORBIDDEN",
+            "message": "无权执行该操作"
+          }
+        }
+      }
+    },
+    {
+      "id": "AC-06",
+      "name": "inspector token abnormalOnly=yes -> 403, no records",
+      "ok": true,
+      "detail": {
+        "status": 403,
+        "body": {
+          "error": {
+            "code": "FORBIDDEN",
+            "message": "无权执行该操作"
+          }
+        }
+      }
+    },
+    {
+      "id": "AC-06",
+      "name": "inspector token abnormalOnly= -> 403, no records",
+      "ok": true,
+      "detail": {
+        "status": 403,
+        "body": {
+          "error": {
+            "code": "FORBIDDEN",
+            "message": "无权执行该操作"
+          }
+        }
+      }
+    },
+    {
+      "id": "AC-06",
+      "name": "baseline no token no option -> 401",
+      "ok": true
+    },
+    {
+      "id": "AC-06",
+      "name": "baseline invalid token no option -> 401",
+      "ok": true
+    },
+    {
+      "id": "AC-06",
+      "name": "baseline inspector token no option -> 403",
+      "ok": true
+    },
+    {
+      "id": "Q1/FR-009",
+      "name": "abnormalOnly= -> 400 INVALID_VALUE",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "abnormalOnly",
+                "reason": "INVALID_VALUE"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "Q1/FR-009",
+      "name": "abnormalOnly -> 400 INVALID_VALUE",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "abnormalOnly",
+                "reason": "INVALID_VALUE"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "Q1/FR-009",
+      "name": "abnormalOnly=1 -> 400 INVALID_VALUE",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "abnormalOnly",
+                "reason": "INVALID_VALUE"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "Q1/FR-009",
+      "name": "abnormalOnly=yes -> 400 INVALID_VALUE",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "abnormalOnly",
+                "reason": "INVALID_VALUE"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "Q1/FR-009",
+      "name": "abnormalOnly=ture -> 400 INVALID_VALUE",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "abnormalOnly",
+                "reason": "INVALID_VALUE"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "Q1/FR-009",
+      "name": "abnormalOnly=%20true -> 400 INVALID_VALUE",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "abnormalOnly",
+                "reason": "INVALID_VALUE"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "Q1/FR-009",
+      "name": "abnormalOnly=true%20 -> 400 INVALID_VALUE",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "abnormalOnly",
+                "reason": "INVALID_VALUE"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "Q1/FR-009",
+      "name": "abnormalOnly=0 -> 400 INVALID_VALUE",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "abnormalOnly",
+                "reason": "INVALID_VALUE"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "Q1/FR-009",
+      "name": "abnormalOnly=null -> 400 INVALID_VALUE",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "abnormalOnly",
+                "reason": "INVALID_VALUE"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "Q1/FR-009",
+      "name": "abnormalOnly=truee -> 400 INVALID_VALUE",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "abnormalOnly",
+                "reason": "INVALID_VALUE"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "Q1/FR-009",
+      "name": "abnormalOnly=tru%C5%BFe -> 400 INVALID_VALUE",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "abnormalOnly",
+                "reason": "INVALID_VALUE"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "Q1/FR-009",
+      "name": "abnormalOnly=%C5%BFalse -> 400 INVALID_VALUE",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "abnormalOnly",
+                "reason": "INVALID_VALUE"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "Q1/FR-010",
+      "name": "&abnormalOnly=true&abnormalOnly=true -> 400 MULTIPLE_VALUES",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "abnormalOnly",
+                "reason": "MULTIPLE_VALUES"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "Q1/FR-010",
+      "name": "&abnormalOnly=true&abnormalOnly=false -> 400 MULTIPLE_VALUES",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "abnormalOnly",
+                "reason": "MULTIPLE_VALUES"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "Q1/FR-010",
+      "name": "&abnormalOnly=yes&abnormalOnly -> 400 MULTIPLE_VALUES",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "abnormalOnly",
+                "reason": "MULTIPLE_VALUES"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "FR-011",
+      "name": "both invalid -> 400 lists both: /v1/inspection-records?abnormalOnly=yes",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "deviceId",
+                "reason": "REQUIRED"
+              },
+              {
+                "field": "abnormalOnly",
+                "reason": "INVALID_VALUE"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "FR-011",
+      "name": "both invalid -> 400 lists both: /v1/inspection-records?deviceId=xxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "deviceId",
+                "reason": "TOO_LONG"
+              },
+              {
+                "field": "abnormalOnly",
+                "reason": "INVALID_VALUE"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "FR-011",
+      "name": "both invalid -> 400 lists both: /v1/inspection-records?deviceId=a&deviceId=b&abnormalOnly=tr",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "deviceId",
+                "reason": "MULTIPLE_VALUES"
+              },
+              {
+                "field": "abnormalOnly",
+                "reason": "MULTIPLE_VALUES"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "FR-013",
+      "name": "deviceId rule with abnormalOnly=true: /v1/inspection-records?abnormalOnly=true",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "deviceId",
+                "reason": "REQUIRED"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "FR-013",
+      "name": "deviceId rule with abnormalOnly=true: /v1/inspection-records?deviceId=%20%20&abnormalOnly=true",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "deviceId",
+                "reason": "REQUIRED"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "FR-013",
+      "name": "deviceId rule with abnormalOnly=true: /v1/inspection-records?deviceId=xxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "deviceId",
+                "reason": "TOO_LONG"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "FR-013",
+      "name": "128-char deviceId with true -> 200",
+      "ok": true
+    },
+    {
+      "id": "Invariant2",
+      "name": "records unchanged after all queries",
+      "ok": true
+    },
+    {
+      "id": "AC-01/AC-02",
+      "name": "8 parallel queries (true / none) consistent",
+      "ok": true
+    },
+    {
+      "id": "AC-07",
+      "name": "openapi lists abnormalOnly optional query, enum true/false, describes case-insensitive & 400",
+      "ok": true,
+      "detail": {
+        "param": {
+          "name": "abnormalOnly",
+          "in": "query",
+          "required": false,
+          "description": "只看异常：true 只返回结论为 ABNORMAL（异常）的记录；不带或 false 返回全部记录。取值只接受 true / false（不区分大小写），只能出现一次；其他取值（含空值）或重复出现返回 400。",
+          "schema": {
+            "type": "string",
+            "enum": [
+              "true",
+              "false"
+            ]
+          }
+        },
+        "r400": "输入不符合要求（VALIDATION_FAILED：deviceId 缺少、空白、过长或重复；abnormalOnly 取值不是 true/false 或重复）",
+        "r200": "该设备的记录（从新到旧）；abnormalOnly=true 时只含结论为 ABNORMAL 的记录",
+        "errEnum": "{\"type\":\"object\",\"required\":[\"error\"],\"properties\":{\"error\":{\"type\":\"object\",\"required\":[\"code\",\"message\"],\"properties\":{\"code\":{\"type\":\"string\",\"enum\":[\"UNAUTHENTICATED\",\"FORBIDDEN\",\"VALIDATION_FAILED\",\"NOT_FOUND\",\"SERVICE_UNAVAILABLE\",\"INTERNAL_ERROR\"]},\"message\":{\"type\":\"string\"},\"fields\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"required\":[\"field\",\"reason\"],\"properties\":{\"field\":{\"type\":\"string\",\"enum\":[\"deviceId\",\"storeId\",\"conclusion\",\"note\",\"body\",\"abnormalOnly\"]},\"reason\":{\"type\":\"string\",\"enum\":[\"REQUIRED\",\"INVALID_TYPE\",\"INVALID_VALUE\",\"TOO_LONG\",\"MULTIPLE_VALUES\",\"MALFORMED\",\"TOO_LARGE\"]}}}}}}}}"
+      }
+    },
+    {
+      "id": "AC-07",
+      "name": "openapi contains no token",
+      "ok": true
+    }
+  ]
+}

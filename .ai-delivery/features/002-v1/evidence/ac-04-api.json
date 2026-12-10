@@ -1,0 +1,101 @@
+{
+  "run": "vtb53c63f9",
+  "devices": {
+    "mix": "vtb53c63f9-DM",
+    "norm": "vtb53c63f9-DN",
+    "other": "vtb53c63f9-DO",
+    "empty": "vtb53c63f9-DE"
+  },
+  "checks": [
+    {
+      "id": "AC-04",
+      "name": "only-normal device: 200 {deviceId, records:[]}",
+      "ok": true
+    },
+    {
+      "id": "AC-04",
+      "name": "control: only-normal device has 2 records without option",
+      "ok": true
+    },
+    {
+      "id": "AC-04",
+      "name": "never-recorded device: 200 {deviceId, records:[]}",
+      "ok": true
+    }
+  ],
+  "exchanges": [
+    {
+      "label": "AC-04 only-normal device true",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DN&abnormalOnly=true",
+        "auth": "manager(QA_MANAGER_TOKEN)"
+      },
+      "status": 200,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "deviceId": "vtb53c63f9-DN",
+        "records": []
+      },
+      "at": "2026-12-10T08:27:25.759Z"
+    },
+    {
+      "label": "AC-04 only-normal device no option (control)",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DN",
+        "auth": "manager(QA_MANAGER_TOKEN)"
+      },
+      "status": 200,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "deviceId": "vtb53c63f9-DN",
+        "records": [
+          {
+            "recordId": "486eb5a5-32ba-402c-8f4c-e84d7e0abc32",
+            "deviceId": "vtb53c63f9-DN",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "NORMAL",
+            "note": null,
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.709Z"
+          },
+          {
+            "recordId": "8aee274d-b95a-4537-b380-2cfa3e24cb1b",
+            "deviceId": "vtb53c63f9-DN",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "NORMAL",
+            "note": "n1",
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.695Z"
+          }
+        ]
+      },
+      "at": "2026-12-10T08:27:25.762Z"
+    },
+    {
+      "label": "AC-04 never-recorded device true",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DE&abnormalOnly=true",
+        "auth": "manager(QA_MANAGER_TOKEN)"
+      },
+      "status": 200,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "deviceId": "vtb53c63f9-DE",
+        "records": []
+      },
+      "at": "2026-12-10T08:27:25.764Z"
+    }
+  ]
+}
