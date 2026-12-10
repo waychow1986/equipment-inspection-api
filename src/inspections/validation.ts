@@ -62,13 +62,32 @@ function requiredString(
   return value;
 }
 
-/** Validates the `deviceId` query parameter (INT-002); other query parameters are ignored. */
+/**
+ * Validates the `deviceId` query parameter (INT-002); `abnormalOnly` is validated by
+ * `validateAbnormalOnly`, other query parameters are ignored.
+ */
 export function validateDeviceQuery(query: unknown): { ok: true; value: string } | { ok: false; fields: FieldError[] } {
   const raw = isPlainObject(query) ? query.deviceId : undefined;
   if (Array.isArray(raw)) return { ok: false, fields: [{ field: 'deviceId', reason: 'MULTIPLE_VALUES' }] };
   const fields: FieldError[] = [];
   const value = requiredString({ deviceId: raw }, 'deviceId', LIMITS.deviceId, fields);
   return value === undefined ? { ok: false, fields } : { ok: true, value };
+}
+
+const ABNORMAL_ONLY_TRUE = /^true$/i;
+const ABNORMAL_ONLY_FALSE = /^false$/i;
+
+/**
+ * Validates the optional `abnormalOnly` query parameter (INT-003). Accepts exactly `true` or `false`,
+ * ASCII case-insensitive (no `u` flag, so non-ASCII look-alikes do not fold), no trimming; absent means false.
+ */
+export function validateAbnormalOnly(query: unknown): { ok: true; value: boolean } | { ok: false; fields: FieldError[] } {
+  const raw = isPlainObject(query) ? query.abnormalOnly : undefined;
+  if (raw === undefined) return { ok: true, value: false };
+  if (Array.isArray(raw)) return { ok: false, fields: [{ field: 'abnormalOnly', reason: 'MULTIPLE_VALUES' }] };
+  if (typeof raw === 'string' && ABNORMAL_ONLY_TRUE.test(raw)) return { ok: true, value: true };
+  if (typeof raw === 'string' && ABNORMAL_ONLY_FALSE.test(raw)) return { ok: true, value: false };
+  return { ok: false, fields: [{ field: 'abnormalOnly', reason: 'INVALID_VALUE' }] };
 }
 
 export function validateSubmission(body: unknown): ValidationResult {

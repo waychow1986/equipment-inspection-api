@@ -11,10 +11,17 @@ export interface InspectionRecord extends NewInspectionRecord {
   submittedAt: string;
 }
 
+export interface ListOptions {
+  abnormalOnly?: boolean;
+}
+
 export interface InspectionRepository {
   insert(record: NewInspectionRecord): Promise<InspectionRecord>;
-  /** All records of one device, newest first; ties on submission time: later insertion first. */
-  listByDevice(deviceId: string): Promise<InspectionRecord[]>;
+  /**
+   * All records of one device (only ABNORMAL ones when `abnormalOnly` is true), newest first;
+   * ties on submission time: later insertion first.
+   */
+  listByDevice(deviceId: string, options?: ListOptions): Promise<InspectionRecord[]>;
 }
 
 export function newRecordId(): string {
@@ -56,6 +63,8 @@ export function createPgRepository(pool: Pool, schema: string): InspectionReposi
     VALUES ($1, $2, $3, $4, $5, $6) RETURNING ${SELECT_COLUMNS}`;
   const listSql = `SELECT ${SELECT_COLUMNS} FROM ${table}
     WHERE device_id = $1 ORDER BY submitted_at DESC, seq DESC`;
+  const listAbnormalSql = `SELECT ${SELECT_COLUMNS} FROM ${table}
+    WHERE device_id = $1 AND conclusion = 'ABNORMAL' ORDER BY submitted_at DESC, seq DESC`;
   return {
     async insert(record) {
       const result = await pool.query<Row>({
@@ -67,12 +76,12 @@ export function createPgRepository(pool: Pool, schema: string): InspectionReposi
       if (!row) throw new Error('insert returned no row');
       return toRecord(row);
     },
-    async listByDevice(deviceId) {
-      const result = await pool.query<Row>({
-        name: `list_inspection_records_${schema}`,
-        text: listSql,
-        values: [deviceId],
-      });
+    async listByDevice(deviceId, options) {
+      const result = await pool.query<Row>(
+        options?.abnormalOnly === true
+          ? { name: `list_abnormal_inspection_records_${schema}`, text: listAbnormalSql, values: [deviceId] }
+          : { name: `list_inspection_records_${schema}`, text: listSql, values: [deviceId] },
+      );
       return result.rows.map(toRecord);
     },
   };
