@@ -1,0 +1,1091 @@
+{
+  "run": "vtb53c63f9",
+  "devices": {
+    "mix": "vtb53c63f9-DM",
+    "norm": "vtb53c63f9-DN",
+    "other": "vtb53c63f9-DO",
+    "empty": "vtb53c63f9-DE"
+  },
+  "checks": [
+    {
+      "id": "AC-02",
+      "name": "no option: 200, 6 records equal to submitted reverse order",
+      "ok": true,
+      "detail": {
+        "count": 6
+      }
+    },
+    {
+      "id": "AC-02",
+      "name": "abnormalOnly=false identical to no option",
+      "ok": true
+    },
+    {
+      "id": "AC-02",
+      "name": "abnormalOnly=False identical to no option",
+      "ok": true
+    },
+    {
+      "id": "AC-02",
+      "name": "abnormalOnly=FALSE identical to no option",
+      "ok": true
+    },
+    {
+      "id": "AC-02",
+      "name": "abnormalOnly=fAlSe identical to no option",
+      "ok": true
+    },
+    {
+      "id": "AC-02/FR-015",
+      "name": "unknown param &foo=bar ignored",
+      "ok": true
+    },
+    {
+      "id": "AC-02/FR-015",
+      "name": "unknown param &conclusion=ABNORMAL ignored",
+      "ok": true
+    },
+    {
+      "id": "AC-02/FR-015",
+      "name": "unknown param &abnormalonly=true ignored",
+      "ok": true
+    },
+    {
+      "id": "AC-02/FR-015",
+      "name": "unknown param &AbnormalOnly=true ignored",
+      "ok": true
+    },
+    {
+      "id": "Invariant2",
+      "name": "records unchanged after all queries",
+      "ok": true
+    },
+    {
+      "id": "AC-01/AC-02",
+      "name": "8 parallel queries (true / none) consistent",
+      "ok": true
+    }
+  ],
+  "exchanges": [
+    {
+      "label": "submit vtb53c63f9-DM NORMAL",
+      "request": {
+        "method": "POST",
+        "path": "/v1/inspection-records",
+        "auth": "inspector(QA_INSPECTOR_1_TOKEN)",
+        "body": {
+          "deviceId": "vtb53c63f9-DM",
+          "storeId": "vtb53c63f9-S1",
+          "conclusion": "NORMAL",
+          "note": null
+        }
+      },
+      "status": 201,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "recordId": "453f3944-dc49-4f9d-abcb-40cc12696bb2",
+        "deviceId": "vtb53c63f9-DM",
+        "storeId": "vtb53c63f9-S1",
+        "conclusion": "NORMAL",
+        "note": null,
+        "inspectorId": "qa-inspector-1",
+        "submittedAt": "2026-12-10T08:27:25.656Z"
+      },
+      "at": "2026-12-10T08:27:25.663Z"
+    },
+    {
+      "label": "submit vtb53c63f9-DM ABNORMAL",
+      "request": {
+        "method": "POST",
+        "path": "/v1/inspection-records",
+        "auth": "inspector(QA_INSPECTOR_1_TOKEN)",
+        "body": {
+          "deviceId": "vtb53c63f9-DM",
+          "storeId": "vtb53c63f9-S1",
+          "conclusion": "ABNORMAL",
+          "note": "note-vtb53c63f9-1"
+        }
+      },
+      "status": 201,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "recordId": "d47e05a0-4122-48c3-ab7f-7ca670f94f98",
+        "deviceId": "vtb53c63f9-DM",
+        "storeId": "vtb53c63f9-S1",
+        "conclusion": "ABNORMAL",
+        "note": "note-vtb53c63f9-1",
+        "inspectorId": "qa-inspector-1",
+        "submittedAt": "2026-12-10T08:27:25.667Z"
+      },
+      "at": "2026-12-10T08:27:25.671Z"
+    },
+    {
+      "label": "submit vtb53c63f9-DM NORMAL",
+      "request": {
+        "method": "POST",
+        "path": "/v1/inspection-records",
+        "auth": "inspector(QA_INSPECTOR_1_TOKEN)",
+        "body": {
+          "deviceId": "vtb53c63f9-DM",
+          "storeId": "vtb53c63f9-S2",
+          "conclusion": "NORMAL",
+          "note": null
+        }
+      },
+      "status": 201,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "recordId": "fdde2bb1-6fb6-4270-b454-52b1df3f4847",
+        "deviceId": "vtb53c63f9-DM",
+        "storeId": "vtb53c63f9-S2",
+        "conclusion": "NORMAL",
+        "note": null,
+        "inspectorId": "qa-inspector-1",
+        "submittedAt": "2026-12-10T08:27:25.673Z"
+      },
+      "at": "2026-12-10T08:27:25.677Z"
+    },
+    {
+      "label": "submit vtb53c63f9-DM ABNORMAL",
+      "request": {
+        "method": "POST",
+        "path": "/v1/inspection-records",
+        "auth": "inspector(QA_INSPECTOR_1_TOKEN)",
+        "body": {
+          "deviceId": "vtb53c63f9-DM",
+          "storeId": "vtb53c63f9-S1",
+          "conclusion": "ABNORMAL",
+          "note": "note-vtb53c63f9-3"
+        }
+      },
+      "status": 201,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "recordId": "b1f0a325-3b5f-4c87-8436-7c8e23e5c2d0",
+        "deviceId": "vtb53c63f9-DM",
+        "storeId": "vtb53c63f9-S1",
+        "conclusion": "ABNORMAL",
+        "note": "note-vtb53c63f9-3",
+        "inspectorId": "qa-inspector-1",
+        "submittedAt": "2026-12-10T08:27:25.679Z"
+      },
+      "at": "2026-12-10T08:27:25.682Z"
+    },
+    {
+      "label": "submit vtb53c63f9-DM ABNORMAL",
+      "request": {
+        "method": "POST",
+        "path": "/v1/inspection-records",
+        "auth": "inspector(QA_INSPECTOR_1_TOKEN)",
+        "body": {
+          "deviceId": "vtb53c63f9-DM",
+          "storeId": "vtb53c63f9-S2",
+          "conclusion": "ABNORMAL",
+          "note": null
+        }
+      },
+      "status": 201,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "recordId": "1c317921-8eb6-4e19-89ee-4a124784be54",
+        "deviceId": "vtb53c63f9-DM",
+        "storeId": "vtb53c63f9-S2",
+        "conclusion": "ABNORMAL",
+        "note": null,
+        "inspectorId": "qa-inspector-1",
+        "submittedAt": "2026-12-10T08:27:25.684Z"
+      },
+      "at": "2026-12-10T08:27:25.688Z"
+    },
+    {
+      "label": "submit vtb53c63f9-DM NORMAL",
+      "request": {
+        "method": "POST",
+        "path": "/v1/inspection-records",
+        "auth": "inspector(QA_INSPECTOR_1_TOKEN)",
+        "body": {
+          "deviceId": "vtb53c63f9-DM",
+          "storeId": "vtb53c63f9-S1",
+          "conclusion": "NORMAL",
+          "note": "note-vtb53c63f9-5"
+        }
+      },
+      "status": 201,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "recordId": "5bd7eb56-3876-413e-9d13-7ca1c08c2897",
+        "deviceId": "vtb53c63f9-DM",
+        "storeId": "vtb53c63f9-S1",
+        "conclusion": "NORMAL",
+        "note": "note-vtb53c63f9-5",
+        "inspectorId": "qa-inspector-1",
+        "submittedAt": "2026-12-10T08:27:25.690Z"
+      },
+      "at": "2026-12-10T08:27:25.693Z"
+    },
+    {
+      "label": "submit vtb53c63f9-DN NORMAL",
+      "request": {
+        "method": "POST",
+        "path": "/v1/inspection-records",
+        "auth": "inspector(QA_INSPECTOR_1_TOKEN)",
+        "body": {
+          "deviceId": "vtb53c63f9-DN",
+          "storeId": "vtb53c63f9-S1",
+          "conclusion": "NORMAL",
+          "note": "n1"
+        }
+      },
+      "status": 201,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "recordId": "8aee274d-b95a-4537-b380-2cfa3e24cb1b",
+        "deviceId": "vtb53c63f9-DN",
+        "storeId": "vtb53c63f9-S1",
+        "conclusion": "NORMAL",
+        "note": "n1",
+        "inspectorId": "qa-inspector-1",
+        "submittedAt": "2026-12-10T08:27:25.695Z"
+      },
+      "at": "2026-12-10T08:27:25.707Z"
+    },
+    {
+      "label": "submit vtb53c63f9-DN NORMAL",
+      "request": {
+        "method": "POST",
+        "path": "/v1/inspection-records",
+        "auth": "inspector(QA_INSPECTOR_1_TOKEN)",
+        "body": {
+          "deviceId": "vtb53c63f9-DN",
+          "storeId": "vtb53c63f9-S1",
+          "conclusion": "NORMAL",
+          "note": null
+        }
+      },
+      "status": 201,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "recordId": "486eb5a5-32ba-402c-8f4c-e84d7e0abc32",
+        "deviceId": "vtb53c63f9-DN",
+        "storeId": "vtb53c63f9-S1",
+        "conclusion": "NORMAL",
+        "note": null,
+        "inspectorId": "qa-inspector-1",
+        "submittedAt": "2026-12-10T08:27:25.709Z"
+      },
+      "at": "2026-12-10T08:27:25.712Z"
+    },
+    {
+      "label": "submit vtb53c63f9-DO ABNORMAL",
+      "request": {
+        "method": "POST",
+        "path": "/v1/inspection-records",
+        "auth": "inspector(QA_INSPECTOR_1_TOKEN)",
+        "body": {
+          "deviceId": "vtb53c63f9-DO",
+          "storeId": "vtb53c63f9-S1",
+          "conclusion": "ABNORMAL",
+          "note": "o1"
+        }
+      },
+      "status": 201,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "recordId": "34118447-c73b-488e-ab69-bf7043146930",
+        "deviceId": "vtb53c63f9-DO",
+        "storeId": "vtb53c63f9-S1",
+        "conclusion": "ABNORMAL",
+        "note": "o1",
+        "inspectorId": "qa-inspector-1",
+        "submittedAt": "2026-12-10T08:27:25.714Z"
+      },
+      "at": "2026-12-10T08:27:25.717Z"
+    },
+    {
+      "label": "submit vtb53c63f9-DO ABNORMAL",
+      "request": {
+        "method": "POST",
+        "path": "/v1/inspection-records",
+        "auth": "inspector(QA_INSPECTOR_1_TOKEN)",
+        "body": {
+          "deviceId": "vtb53c63f9-DO",
+          "storeId": "vtb53c63f9-S3",
+          "conclusion": "ABNORMAL",
+          "note": "o2"
+        }
+      },
+      "status": 201,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "recordId": "60e1785a-d914-4a3a-a463-265120958a71",
+        "deviceId": "vtb53c63f9-DO",
+        "storeId": "vtb53c63f9-S3",
+        "conclusion": "ABNORMAL",
+        "note": "o2",
+        "inspectorId": "qa-inspector-1",
+        "submittedAt": "2026-12-10T08:27:25.719Z"
+      },
+      "at": "2026-12-10T08:27:25.723Z"
+    },
+    {
+      "label": "AC-02 no option",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DM",
+        "auth": "manager(QA_MANAGER_TOKEN)"
+      },
+      "status": 200,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "deviceId": "vtb53c63f9-DM",
+        "records": [
+          {
+            "recordId": "5bd7eb56-3876-413e-9d13-7ca1c08c2897",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "NORMAL",
+            "note": "note-vtb53c63f9-5",
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.690Z"
+          },
+          {
+            "recordId": "1c317921-8eb6-4e19-89ee-4a124784be54",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S2",
+            "conclusion": "ABNORMAL",
+            "note": null,
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.684Z"
+          },
+          {
+            "recordId": "b1f0a325-3b5f-4c87-8436-7c8e23e5c2d0",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "ABNORMAL",
+            "note": "note-vtb53c63f9-3",
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.679Z"
+          },
+          {
+            "recordId": "fdde2bb1-6fb6-4270-b454-52b1df3f4847",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S2",
+            "conclusion": "NORMAL",
+            "note": null,
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.673Z"
+          },
+          {
+            "recordId": "d47e05a0-4122-48c3-ab7f-7ca670f94f98",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "ABNORMAL",
+            "note": "note-vtb53c63f9-1",
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.667Z"
+          },
+          {
+            "recordId": "453f3944-dc49-4f9d-abcb-40cc12696bb2",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "NORMAL",
+            "note": null,
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.656Z"
+          }
+        ]
+      },
+      "at": "2026-12-10T08:27:25.727Z"
+    },
+    {
+      "label": "AC-02 abnormalOnly=false",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DM&abnormalOnly=false",
+        "auth": "manager(QA_MANAGER_TOKEN)"
+      },
+      "status": 200,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "deviceId": "vtb53c63f9-DM",
+        "records": [
+          {
+            "recordId": "5bd7eb56-3876-413e-9d13-7ca1c08c2897",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "NORMAL",
+            "note": "note-vtb53c63f9-5",
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.690Z"
+          },
+          {
+            "recordId": "1c317921-8eb6-4e19-89ee-4a124784be54",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S2",
+            "conclusion": "ABNORMAL",
+            "note": null,
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.684Z"
+          },
+          {
+            "recordId": "b1f0a325-3b5f-4c87-8436-7c8e23e5c2d0",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "ABNORMAL",
+            "note": "note-vtb53c63f9-3",
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.679Z"
+          },
+          {
+            "recordId": "fdde2bb1-6fb6-4270-b454-52b1df3f4847",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S2",
+            "conclusion": "NORMAL",
+            "note": null,
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.673Z"
+          },
+          {
+            "recordId": "d47e05a0-4122-48c3-ab7f-7ca670f94f98",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "ABNORMAL",
+            "note": "note-vtb53c63f9-1",
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.667Z"
+          },
+          {
+            "recordId": "453f3944-dc49-4f9d-abcb-40cc12696bb2",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "NORMAL",
+            "note": null,
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.656Z"
+          }
+        ]
+      },
+      "at": "2026-12-10T08:27:25.730Z"
+    },
+    {
+      "label": "AC-02 abnormalOnly=False",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DM&abnormalOnly=False",
+        "auth": "manager(QA_MANAGER_TOKEN)"
+      },
+      "status": 200,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "deviceId": "vtb53c63f9-DM",
+        "records": [
+          {
+            "recordId": "5bd7eb56-3876-413e-9d13-7ca1c08c2897",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "NORMAL",
+            "note": "note-vtb53c63f9-5",
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.690Z"
+          },
+          {
+            "recordId": "1c317921-8eb6-4e19-89ee-4a124784be54",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S2",
+            "conclusion": "ABNORMAL",
+            "note": null,
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.684Z"
+          },
+          {
+            "recordId": "b1f0a325-3b5f-4c87-8436-7c8e23e5c2d0",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "ABNORMAL",
+            "note": "note-vtb53c63f9-3",
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.679Z"
+          },
+          {
+            "recordId": "fdde2bb1-6fb6-4270-b454-52b1df3f4847",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S2",
+            "conclusion": "NORMAL",
+            "note": null,
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.673Z"
+          },
+          {
+            "recordId": "d47e05a0-4122-48c3-ab7f-7ca670f94f98",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "ABNORMAL",
+            "note": "note-vtb53c63f9-1",
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.667Z"
+          },
+          {
+            "recordId": "453f3944-dc49-4f9d-abcb-40cc12696bb2",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "NORMAL",
+            "note": null,
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.656Z"
+          }
+        ]
+      },
+      "at": "2026-12-10T08:27:25.732Z"
+    },
+    {
+      "label": "AC-02 abnormalOnly=FALSE",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DM&abnormalOnly=FALSE",
+        "auth": "manager(QA_MANAGER_TOKEN)"
+      },
+      "status": 200,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "deviceId": "vtb53c63f9-DM",
+        "records": [
+          {
+            "recordId": "5bd7eb56-3876-413e-9d13-7ca1c08c2897",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "NORMAL",
+            "note": "note-vtb53c63f9-5",
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.690Z"
+          },
+          {
+            "recordId": "1c317921-8eb6-4e19-89ee-4a124784be54",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S2",
+            "conclusion": "ABNORMAL",
+            "note": null,
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.684Z"
+          },
+          {
+            "recordId": "b1f0a325-3b5f-4c87-8436-7c8e23e5c2d0",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "ABNORMAL",
+            "note": "note-vtb53c63f9-3",
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.679Z"
+          },
+          {
+            "recordId": "fdde2bb1-6fb6-4270-b454-52b1df3f4847",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S2",
+            "conclusion": "NORMAL",
+            "note": null,
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.673Z"
+          },
+          {
+            "recordId": "d47e05a0-4122-48c3-ab7f-7ca670f94f98",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "ABNORMAL",
+            "note": "note-vtb53c63f9-1",
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.667Z"
+          },
+          {
+            "recordId": "453f3944-dc49-4f9d-abcb-40cc12696bb2",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "NORMAL",
+            "note": null,
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.656Z"
+          }
+        ]
+      },
+      "at": "2026-12-10T08:27:25.735Z"
+    },
+    {
+      "label": "AC-02 abnormalOnly=fAlSe",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DM&abnormalOnly=fAlSe",
+        "auth": "manager(QA_MANAGER_TOKEN)"
+      },
+      "status": 200,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "deviceId": "vtb53c63f9-DM",
+        "records": [
+          {
+            "recordId": "5bd7eb56-3876-413e-9d13-7ca1c08c2897",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "NORMAL",
+            "note": "note-vtb53c63f9-5",
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.690Z"
+          },
+          {
+            "recordId": "1c317921-8eb6-4e19-89ee-4a124784be54",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S2",
+            "conclusion": "ABNORMAL",
+            "note": null,
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.684Z"
+          },
+          {
+            "recordId": "b1f0a325-3b5f-4c87-8436-7c8e23e5c2d0",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "ABNORMAL",
+            "note": "note-vtb53c63f9-3",
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.679Z"
+          },
+          {
+            "recordId": "fdde2bb1-6fb6-4270-b454-52b1df3f4847",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S2",
+            "conclusion": "NORMAL",
+            "note": null,
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.673Z"
+          },
+          {
+            "recordId": "d47e05a0-4122-48c3-ab7f-7ca670f94f98",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "ABNORMAL",
+            "note": "note-vtb53c63f9-1",
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.667Z"
+          },
+          {
+            "recordId": "453f3944-dc49-4f9d-abcb-40cc12696bb2",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "NORMAL",
+            "note": null,
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.656Z"
+          }
+        ]
+      },
+      "at": "2026-12-10T08:27:25.737Z"
+    },
+    {
+      "label": "AC-02 unknown param &foo=bar",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DM&foo=bar",
+        "auth": "manager(QA_MANAGER_TOKEN)"
+      },
+      "status": 200,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "deviceId": "vtb53c63f9-DM",
+        "records": [
+          {
+            "recordId": "5bd7eb56-3876-413e-9d13-7ca1c08c2897",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "NORMAL",
+            "note": "note-vtb53c63f9-5",
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.690Z"
+          },
+          {
+            "recordId": "1c317921-8eb6-4e19-89ee-4a124784be54",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S2",
+            "conclusion": "ABNORMAL",
+            "note": null,
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.684Z"
+          },
+          {
+            "recordId": "b1f0a325-3b5f-4c87-8436-7c8e23e5c2d0",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "ABNORMAL",
+            "note": "note-vtb53c63f9-3",
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.679Z"
+          },
+          {
+            "recordId": "fdde2bb1-6fb6-4270-b454-52b1df3f4847",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S2",
+            "conclusion": "NORMAL",
+            "note": null,
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.673Z"
+          },
+          {
+            "recordId": "d47e05a0-4122-48c3-ab7f-7ca670f94f98",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "ABNORMAL",
+            "note": "note-vtb53c63f9-1",
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.667Z"
+          },
+          {
+            "recordId": "453f3944-dc49-4f9d-abcb-40cc12696bb2",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "NORMAL",
+            "note": null,
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.656Z"
+          }
+        ]
+      },
+      "at": "2026-12-10T08:27:25.739Z"
+    },
+    {
+      "label": "AC-02 unknown param &conclusion=ABNORMAL",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DM&conclusion=ABNORMAL",
+        "auth": "manager(QA_MANAGER_TOKEN)"
+      },
+      "status": 200,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "deviceId": "vtb53c63f9-DM",
+        "records": [
+          {
+            "recordId": "5bd7eb56-3876-413e-9d13-7ca1c08c2897",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "NORMAL",
+            "note": "note-vtb53c63f9-5",
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.690Z"
+          },
+          {
+            "recordId": "1c317921-8eb6-4e19-89ee-4a124784be54",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S2",
+            "conclusion": "ABNORMAL",
+            "note": null,
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.684Z"
+          },
+          {
+            "recordId": "b1f0a325-3b5f-4c87-8436-7c8e23e5c2d0",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "ABNORMAL",
+            "note": "note-vtb53c63f9-3",
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.679Z"
+          },
+          {
+            "recordId": "fdde2bb1-6fb6-4270-b454-52b1df3f4847",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S2",
+            "conclusion": "NORMAL",
+            "note": null,
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.673Z"
+          },
+          {
+            "recordId": "d47e05a0-4122-48c3-ab7f-7ca670f94f98",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "ABNORMAL",
+            "note": "note-vtb53c63f9-1",
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.667Z"
+          },
+          {
+            "recordId": "453f3944-dc49-4f9d-abcb-40cc12696bb2",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "NORMAL",
+            "note": null,
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.656Z"
+          }
+        ]
+      },
+      "at": "2026-12-10T08:27:25.741Z"
+    },
+    {
+      "label": "AC-02 unknown param &abnormalonly=true",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DM&abnormalonly=true",
+        "auth": "manager(QA_MANAGER_TOKEN)"
+      },
+      "status": 200,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "deviceId": "vtb53c63f9-DM",
+        "records": [
+          {
+            "recordId": "5bd7eb56-3876-413e-9d13-7ca1c08c2897",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "NORMAL",
+            "note": "note-vtb53c63f9-5",
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.690Z"
+          },
+          {
+            "recordId": "1c317921-8eb6-4e19-89ee-4a124784be54",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S2",
+            "conclusion": "ABNORMAL",
+            "note": null,
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.684Z"
+          },
+          {
+            "recordId": "b1f0a325-3b5f-4c87-8436-7c8e23e5c2d0",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "ABNORMAL",
+            "note": "note-vtb53c63f9-3",
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.679Z"
+          },
+          {
+            "recordId": "fdde2bb1-6fb6-4270-b454-52b1df3f4847",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S2",
+            "conclusion": "NORMAL",
+            "note": null,
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.673Z"
+          },
+          {
+            "recordId": "d47e05a0-4122-48c3-ab7f-7ca670f94f98",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "ABNORMAL",
+            "note": "note-vtb53c63f9-1",
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.667Z"
+          },
+          {
+            "recordId": "453f3944-dc49-4f9d-abcb-40cc12696bb2",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "NORMAL",
+            "note": null,
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.656Z"
+          }
+        ]
+      },
+      "at": "2026-12-10T08:27:25.743Z"
+    },
+    {
+      "label": "AC-02 unknown param &AbnormalOnly=true",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DM&AbnormalOnly=true",
+        "auth": "manager(QA_MANAGER_TOKEN)"
+      },
+      "status": 200,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "deviceId": "vtb53c63f9-DM",
+        "records": [
+          {
+            "recordId": "5bd7eb56-3876-413e-9d13-7ca1c08c2897",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "NORMAL",
+            "note": "note-vtb53c63f9-5",
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.690Z"
+          },
+          {
+            "recordId": "1c317921-8eb6-4e19-89ee-4a124784be54",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S2",
+            "conclusion": "ABNORMAL",
+            "note": null,
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.684Z"
+          },
+          {
+            "recordId": "b1f0a325-3b5f-4c87-8436-7c8e23e5c2d0",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "ABNORMAL",
+            "note": "note-vtb53c63f9-3",
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.679Z"
+          },
+          {
+            "recordId": "fdde2bb1-6fb6-4270-b454-52b1df3f4847",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S2",
+            "conclusion": "NORMAL",
+            "note": null,
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.673Z"
+          },
+          {
+            "recordId": "d47e05a0-4122-48c3-ab7f-7ca670f94f98",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "ABNORMAL",
+            "note": "note-vtb53c63f9-1",
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.667Z"
+          },
+          {
+            "recordId": "453f3944-dc49-4f9d-abcb-40cc12696bb2",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "NORMAL",
+            "note": null,
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.656Z"
+          }
+        ]
+      },
+      "at": "2026-12-10T08:27:25.746Z"
+    },
+    {
+      "label": "Invariant 2 re-query no option",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DM",
+        "auth": "manager(QA_MANAGER_TOKEN)"
+      },
+      "status": 200,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "deviceId": "vtb53c63f9-DM",
+        "records": [
+          {
+            "recordId": "5bd7eb56-3876-413e-9d13-7ca1c08c2897",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "NORMAL",
+            "note": "note-vtb53c63f9-5",
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.690Z"
+          },
+          {
+            "recordId": "1c317921-8eb6-4e19-89ee-4a124784be54",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S2",
+            "conclusion": "ABNORMAL",
+            "note": null,
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.684Z"
+          },
+          {
+            "recordId": "b1f0a325-3b5f-4c87-8436-7c8e23e5c2d0",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "ABNORMAL",
+            "note": "note-vtb53c63f9-3",
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.679Z"
+          },
+          {
+            "recordId": "fdde2bb1-6fb6-4270-b454-52b1df3f4847",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S2",
+            "conclusion": "NORMAL",
+            "note": null,
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.673Z"
+          },
+          {
+            "recordId": "d47e05a0-4122-48c3-ab7f-7ca670f94f98",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "ABNORMAL",
+            "note": "note-vtb53c63f9-1",
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.667Z"
+          },
+          {
+            "recordId": "453f3944-dc49-4f9d-abcb-40cc12696bb2",
+            "deviceId": "vtb53c63f9-DM",
+            "storeId": "vtb53c63f9-S1",
+            "conclusion": "NORMAL",
+            "note": null,
+            "inspectorId": "qa-inspector-1",
+            "submittedAt": "2026-12-10T08:27:25.656Z"
+          }
+        ]
+      },
+      "at": "2026-12-10T08:27:25.824Z"
+    }
+  ]
+}

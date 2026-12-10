@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "stepId": "spec",
+  "result": "done",
+  "summary": "按 spec.accept 退回意见修订规格：abnormalOnly 的 true/false 不区分大小写都接受（abnormalOnly=True 与 abnormalOnly=true 结果相同），其他取值与重复出现仍按 Q1 返回 400 并指明 abnormalOnly；FR-001/008/009/016、S2、行为模型、错误表、成功标准与验收表同步更新，两条范围外建议确定不纳入。",
+  "asks": [],
+  "outputs": [
+    ".ai-delivery/features/002-v1/spec.md",
+    ".ai-delivery/features/002-v1/.state/results/NR-DLV-20261210-CDBD4FD9B0B6-0009.json"
+  ]
+}

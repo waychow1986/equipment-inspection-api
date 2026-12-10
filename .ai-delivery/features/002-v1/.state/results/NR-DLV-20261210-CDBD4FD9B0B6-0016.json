@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "stepId": "implement",
+  "result": "done",
+  "summary": "按已批准计划在 GET /v1/inspection-records 上实现可选参数 abnormalOnly（true/false 不区分大小写，其他取值 INVALID_VALUE、重复 MULTIPLE_VALUES 返回 400，与 deviceId 错误合并；新增只读预备语句，原查询语句不动；/openapi.json 与 README 同步），无偏离计划；测试先行：新单元测试实现前 51 个失败、新集成测试在旧仓储上 3/5 失败、新功能测试在旧源码构建上 4/8 失败、openapi 测试改前 2 个失败，实现后全部通过。本机实际运行（dev 数据库）：lint、typecheck、build 通过（各约 1～2 秒）；test:unit 147/147（约 1.2 秒）；test:integration 17/17（约 1.6 秒）；test:functional 42/42（约 6.3 秒，含 AC-08 日志零命中检索）；新端到端用例 node --test 'test/e2e/*.e2e.mjs' 对 localhost 上的真实服务连跑两次 7/7 通过（约 0.2 秒/次），缺少变量时以退出码 1 失败并列出变量名。未运行：对测试环境的端到端用例（尚未部署，由平台执行）与既有冒烟集；未声称已在测试环境验证。",
+  "asks": [],
+  "outputs": [
+    "src/inspections/validation.ts",
+    "src/inspections/repository.ts",
+    "src/inspections/routes.ts",
+    "src/openapi/document.ts",
+    "test/unit/abnormal-only.test.ts",
+    "test/unit/openapi.test.ts",
+    "test/integration/abnormal-only-db.test.ts",
+    "test/functional/abnormal-only.test.ts",
+    "test/e2e/abnormal-only.e2e.mjs",
+    "README.md",
+    ".ai-delivery/features/002-v1/reports/implementation.md"
+  ]
+}

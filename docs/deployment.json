@@ -13,6 +13,20 @@
       "exposed": true
     }
   ],
+  "testIdentities": [
+    {
+      "name": "QA_MANAGER_TOKEN",
+      "purpose": "测试用管理人员令牌（≥32 个字符的高熵随机串，与其他测试令牌不同）；端到端用例与独立核验用它执行按设备查询（含 abnormalOnly）。其 SHA-256 摘要必须登记在应用机密 INSPECTION_ACCESS_TOKENS 的 test 值中，role 为 manager。"
+    },
+    {
+      "name": "QA_INSPECTOR_1_TOKEN",
+      "purpose": "测试用巡检员令牌（≥32 个字符的高熵随机串，与其他测试令牌不同）；端到端用例与独立核验用它经 POST /v1/inspection-records 造数（NORMAL/ABNORMAL 记录），并用于“巡检员查询得到 403”的用例。其 SHA-256 摘要必须登记在 INSPECTION_ACCESS_TOKENS 的 test 值中，role 为 inspector。"
+    },
+    {
+      "name": "QA_INVALID_TOKEN",
+      "purpose": "可选。未登记的令牌（≥32 个字符的随机串，不得登记在 INSPECTION_ACCESS_TOKENS 中），用于“无法识别的令牌得到 401”的用例；未提供时用例自行随机生成。"
+    }
+  ],
   "operations": {
     "errorLogRules": [
       {

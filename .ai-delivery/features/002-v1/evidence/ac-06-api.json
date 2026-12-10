@@ -1,0 +1,496 @@
+{
+  "run": "vtb53c63f9",
+  "devices": {
+    "mix": "vtb53c63f9-DM",
+    "norm": "vtb53c63f9-DN",
+    "other": "vtb53c63f9-DO",
+    "empty": "vtb53c63f9-DE"
+  },
+  "checks": [
+    {
+      "id": "AC-06",
+      "name": "no token abnormalOnly=true -> 401, no records",
+      "ok": true,
+      "detail": {
+        "status": 401,
+        "body": {
+          "error": {
+            "code": "UNAUTHENTICATED",
+            "message": "未识别身份"
+          }
+        }
+      }
+    },
+    {
+      "id": "AC-06",
+      "name": "no token abnormalOnly=yes -> 401, no records",
+      "ok": true,
+      "detail": {
+        "status": 401,
+        "body": {
+          "error": {
+            "code": "UNAUTHENTICATED",
+            "message": "未识别身份"
+          }
+        }
+      }
+    },
+    {
+      "id": "AC-06",
+      "name": "no token abnormalOnly= -> 401, no records",
+      "ok": true,
+      "detail": {
+        "status": 401,
+        "body": {
+          "error": {
+            "code": "UNAUTHENTICATED",
+            "message": "未识别身份"
+          }
+        }
+      }
+    },
+    {
+      "id": "AC-06",
+      "name": "invalid token abnormalOnly=true -> 401, no records",
+      "ok": true,
+      "detail": {
+        "status": 401,
+        "body": {
+          "error": {
+            "code": "UNAUTHENTICATED",
+            "message": "未识别身份"
+          }
+        }
+      }
+    },
+    {
+      "id": "AC-06",
+      "name": "invalid token abnormalOnly=yes -> 401, no records",
+      "ok": true,
+      "detail": {
+        "status": 401,
+        "body": {
+          "error": {
+            "code": "UNAUTHENTICATED",
+            "message": "未识别身份"
+          }
+        }
+      }
+    },
+    {
+      "id": "AC-06",
+      "name": "invalid token abnormalOnly= -> 401, no records",
+      "ok": true,
+      "detail": {
+        "status": 401,
+        "body": {
+          "error": {
+            "code": "UNAUTHENTICATED",
+            "message": "未识别身份"
+          }
+        }
+      }
+    },
+    {
+      "id": "AC-06",
+      "name": "malformed token abnormalOnly=true -> 401, no records",
+      "ok": true,
+      "detail": {
+        "status": 401,
+        "body": {
+          "error": {
+            "code": "UNAUTHENTICATED",
+            "message": "未识别身份"
+          }
+        }
+      }
+    },
+    {
+      "id": "AC-06",
+      "name": "malformed token abnormalOnly=yes -> 401, no records",
+      "ok": true,
+      "detail": {
+        "status": 401,
+        "body": {
+          "error": {
+            "code": "UNAUTHENTICATED",
+            "message": "未识别身份"
+          }
+        }
+      }
+    },
+    {
+      "id": "AC-06",
+      "name": "malformed token abnormalOnly= -> 401, no records",
+      "ok": true,
+      "detail": {
+        "status": 401,
+        "body": {
+          "error": {
+            "code": "UNAUTHENTICATED",
+            "message": "未识别身份"
+          }
+        }
+      }
+    },
+    {
+      "id": "AC-06",
+      "name": "inspector token abnormalOnly=true -> 403, no records",
+      "ok": true,
+      "detail": {
+        "status": 403,
+        "body": {
+          "error": {
+            "code": "FORBIDDEN",
+            "message": "无权执行该操作"
+          }
+        }
+      }
+    },
+    {
+      "id": "AC-06",
+      "name": "inspector token abnormalOnly=yes -> 403, no records",
+      "ok": true,
+      "detail": {
+        "status": 403,
+        "body": {
+          "error": {
+            "code": "FORBIDDEN",
+            "message": "无权执行该操作"
+          }
+        }
+      }
+    },
+    {
+      "id": "AC-06",
+      "name": "inspector token abnormalOnly= -> 403, no records",
+      "ok": true,
+      "detail": {
+        "status": 403,
+        "body": {
+          "error": {
+            "code": "FORBIDDEN",
+            "message": "无权执行该操作"
+          }
+        }
+      }
+    },
+    {
+      "id": "AC-06",
+      "name": "baseline no token no option -> 401",
+      "ok": true
+    },
+    {
+      "id": "AC-06",
+      "name": "baseline invalid token no option -> 401",
+      "ok": true
+    },
+    {
+      "id": "AC-06",
+      "name": "baseline inspector token no option -> 403",
+      "ok": true
+    }
+  ],
+  "exchanges": [
+    {
+      "label": "AC-06 no token abnormalOnly=true",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DM&abnormalOnly=true",
+        "auth": "none"
+      },
+      "status": 401,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": "Bearer"
+      },
+      "body": {
+        "error": {
+          "code": "UNAUTHENTICATED",
+          "message": "未识别身份"
+        }
+      },
+      "at": "2026-12-10T08:27:25.766Z"
+    },
+    {
+      "label": "AC-06 no token abnormalOnly=yes",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DM&abnormalOnly=yes",
+        "auth": "none"
+      },
+      "status": 401,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": "Bearer"
+      },
+      "body": {
+        "error": {
+          "code": "UNAUTHENTICATED",
+          "message": "未识别身份"
+        }
+      },
+      "at": "2026-12-10T08:27:25.767Z"
+    },
+    {
+      "label": "AC-06 no token abnormalOnly=",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DM&abnormalOnly=",
+        "auth": "none"
+      },
+      "status": 401,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": "Bearer"
+      },
+      "body": {
+        "error": {
+          "code": "UNAUTHENTICATED",
+          "message": "未识别身份"
+        }
+      },
+      "at": "2026-12-10T08:27:25.769Z"
+    },
+    {
+      "label": "AC-06 invalid token abnormalOnly=true",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DM&abnormalOnly=true",
+        "auth": "invalid(QA_INVALID_TOKEN)"
+      },
+      "status": 401,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": "Bearer"
+      },
+      "body": {
+        "error": {
+          "code": "UNAUTHENTICATED",
+          "message": "未识别身份"
+        }
+      },
+      "at": "2026-12-10T08:27:25.770Z"
+    },
+    {
+      "label": "AC-06 invalid token abnormalOnly=yes",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DM&abnormalOnly=yes",
+        "auth": "invalid(QA_INVALID_TOKEN)"
+      },
+      "status": 401,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": "Bearer"
+      },
+      "body": {
+        "error": {
+          "code": "UNAUTHENTICATED",
+          "message": "未识别身份"
+        }
+      },
+      "at": "2026-12-10T08:27:25.772Z"
+    },
+    {
+      "label": "AC-06 invalid token abnormalOnly=",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DM&abnormalOnly=",
+        "auth": "invalid(QA_INVALID_TOKEN)"
+      },
+      "status": 401,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": "Bearer"
+      },
+      "body": {
+        "error": {
+          "code": "UNAUTHENTICATED",
+          "message": "未识别身份"
+        }
+      },
+      "at": "2026-12-10T08:27:25.774Z"
+    },
+    {
+      "label": "AC-06 malformed token abnormalOnly=true",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DM&abnormalOnly=true",
+        "auth": "malformed literal \"abc\""
+      },
+      "status": 401,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": "Bearer"
+      },
+      "body": {
+        "error": {
+          "code": "UNAUTHENTICATED",
+          "message": "未识别身份"
+        }
+      },
+      "at": "2026-12-10T08:27:25.775Z"
+    },
+    {
+      "label": "AC-06 malformed token abnormalOnly=yes",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DM&abnormalOnly=yes",
+        "auth": "malformed literal \"abc\""
+      },
+      "status": 401,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": "Bearer"
+      },
+      "body": {
+        "error": {
+          "code": "UNAUTHENTICATED",
+          "message": "未识别身份"
+        }
+      },
+      "at": "2026-12-10T08:27:25.777Z"
+    },
+    {
+      "label": "AC-06 malformed token abnormalOnly=",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DM&abnormalOnly=",
+        "auth": "malformed literal \"abc\""
+      },
+      "status": 401,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": "Bearer"
+      },
+      "body": {
+        "error": {
+          "code": "UNAUTHENTICATED",
+          "message": "未识别身份"
+        }
+      },
+      "at": "2026-12-10T08:27:25.778Z"
+    },
+    {
+      "label": "AC-06 inspector token abnormalOnly=true",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DM&abnormalOnly=true",
+        "auth": "inspector(QA_INSPECTOR_1_TOKEN)"
+      },
+      "status": 403,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "error": {
+          "code": "FORBIDDEN",
+          "message": "无权执行该操作"
+        }
+      },
+      "at": "2026-12-10T08:27:25.780Z"
+    },
+    {
+      "label": "AC-06 inspector token abnormalOnly=yes",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DM&abnormalOnly=yes",
+        "auth": "inspector(QA_INSPECTOR_1_TOKEN)"
+      },
+      "status": 403,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "error": {
+          "code": "FORBIDDEN",
+          "message": "无权执行该操作"
+        }
+      },
+      "at": "2026-12-10T08:27:25.781Z"
+    },
+    {
+      "label": "AC-06 inspector token abnormalOnly=",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DM&abnormalOnly=",
+        "auth": "inspector(QA_INSPECTOR_1_TOKEN)"
+      },
+      "status": 403,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "error": {
+          "code": "FORBIDDEN",
+          "message": "无权执行该操作"
+        }
+      },
+      "at": "2026-12-10T08:27:25.783Z"
+    },
+    {
+      "label": "AC-06 baseline no token no option",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DM",
+        "auth": "none"
+      },
+      "status": 401,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": "Bearer"
+      },
+      "body": {
+        "error": {
+          "code": "UNAUTHENTICATED",
+          "message": "未识别身份"
+        }
+      },
+      "at": "2026-12-10T08:27:25.784Z"
+    },
+    {
+      "label": "AC-06 baseline invalid token no option",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DM",
+        "auth": "invalid(QA_INVALID_TOKEN)"
+      },
+      "status": 401,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": "Bearer"
+      },
+      "body": {
+        "error": {
+          "code": "UNAUTHENTICATED",
+          "message": "未识别身份"
+        }
+      },
+      "at": "2026-12-10T08:27:25.786Z"
+    },
+    {
+      "label": "AC-06 baseline inspector token no option",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DM",
+        "auth": "inspector(QA_INSPECTOR_1_TOKEN)"
+      },
+      "status": 403,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "error": {
+          "code": "FORBIDDEN",
+          "message": "无权执行该操作"
+        }
+      },
+      "at": "2026-12-10T08:27:25.787Z"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "stepId": "spec",
+  "result": "done",
+  "summary": "写出规格：按设备查询增加可选参数 abnormalOnly（true 只返回该设备异常记录，不带或 false 与现在相同），取值不合要求或重复时 400 并指明该项；覆盖 AC-01～AC-08 与人的答案 Q1，无待决问题。",
+  "asks": [],
+  "outputs": [
+    ".ai-delivery/features/002-v1/spec.md",
+    ".ai-delivery/features/002-v1/.state/results/NR-DLV-20261210-CDBD4FD9B0B6-0007.json"
+  ]
+}

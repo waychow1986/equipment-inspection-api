@@ -1,0 +1,1026 @@
+{
+  "run": "vtb53c63f9",
+  "devices": {
+    "mix": "vtb53c63f9-DM",
+    "norm": "vtb53c63f9-DN",
+    "other": "vtb53c63f9-DO",
+    "empty": "vtb53c63f9-DE"
+  },
+  "checks": [
+    {
+      "id": "Q1/FR-009",
+      "name": "abnormalOnly= -> 400 INVALID_VALUE",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "abnormalOnly",
+                "reason": "INVALID_VALUE"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "Q1/FR-009",
+      "name": "abnormalOnly -> 400 INVALID_VALUE",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "abnormalOnly",
+                "reason": "INVALID_VALUE"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "Q1/FR-009",
+      "name": "abnormalOnly=1 -> 400 INVALID_VALUE",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "abnormalOnly",
+                "reason": "INVALID_VALUE"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "Q1/FR-009",
+      "name": "abnormalOnly=yes -> 400 INVALID_VALUE",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "abnormalOnly",
+                "reason": "INVALID_VALUE"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "Q1/FR-009",
+      "name": "abnormalOnly=ture -> 400 INVALID_VALUE",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "abnormalOnly",
+                "reason": "INVALID_VALUE"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "Q1/FR-009",
+      "name": "abnormalOnly=%20true -> 400 INVALID_VALUE",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "abnormalOnly",
+                "reason": "INVALID_VALUE"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "Q1/FR-009",
+      "name": "abnormalOnly=true%20 -> 400 INVALID_VALUE",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "abnormalOnly",
+                "reason": "INVALID_VALUE"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "Q1/FR-009",
+      "name": "abnormalOnly=0 -> 400 INVALID_VALUE",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "abnormalOnly",
+                "reason": "INVALID_VALUE"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "Q1/FR-009",
+      "name": "abnormalOnly=null -> 400 INVALID_VALUE",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "abnormalOnly",
+                "reason": "INVALID_VALUE"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "Q1/FR-009",
+      "name": "abnormalOnly=truee -> 400 INVALID_VALUE",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "abnormalOnly",
+                "reason": "INVALID_VALUE"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "Q1/FR-009",
+      "name": "abnormalOnly=tru%C5%BFe -> 400 INVALID_VALUE",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "abnormalOnly",
+                "reason": "INVALID_VALUE"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "Q1/FR-009",
+      "name": "abnormalOnly=%C5%BFalse -> 400 INVALID_VALUE",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "abnormalOnly",
+                "reason": "INVALID_VALUE"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "Q1/FR-010",
+      "name": "&abnormalOnly=true&abnormalOnly=true -> 400 MULTIPLE_VALUES",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "abnormalOnly",
+                "reason": "MULTIPLE_VALUES"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "Q1/FR-010",
+      "name": "&abnormalOnly=true&abnormalOnly=false -> 400 MULTIPLE_VALUES",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "abnormalOnly",
+                "reason": "MULTIPLE_VALUES"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "Q1/FR-010",
+      "name": "&abnormalOnly=yes&abnormalOnly -> 400 MULTIPLE_VALUES",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "abnormalOnly",
+                "reason": "MULTIPLE_VALUES"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "FR-011",
+      "name": "both invalid -> 400 lists both: /v1/inspection-records?abnormalOnly=yes",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "deviceId",
+                "reason": "REQUIRED"
+              },
+              {
+                "field": "abnormalOnly",
+                "reason": "INVALID_VALUE"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "FR-011",
+      "name": "both invalid -> 400 lists both: /v1/inspection-records?deviceId=xxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "deviceId",
+                "reason": "TOO_LONG"
+              },
+              {
+                "field": "abnormalOnly",
+                "reason": "INVALID_VALUE"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "FR-011",
+      "name": "both invalid -> 400 lists both: /v1/inspection-records?deviceId=a&deviceId=b&abnormalOnly=tr",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "deviceId",
+                "reason": "MULTIPLE_VALUES"
+              },
+              {
+                "field": "abnormalOnly",
+                "reason": "MULTIPLE_VALUES"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "FR-013",
+      "name": "deviceId rule with abnormalOnly=true: /v1/inspection-records?abnormalOnly=true",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "deviceId",
+                "reason": "REQUIRED"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "FR-013",
+      "name": "deviceId rule with abnormalOnly=true: /v1/inspection-records?deviceId=%20%20&abnormalOnly=true",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "deviceId",
+                "reason": "REQUIRED"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "FR-013",
+      "name": "deviceId rule with abnormalOnly=true: /v1/inspection-records?deviceId=xxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "error": {
+            "code": "VALIDATION_FAILED",
+            "message": "输入不符合要求",
+            "fields": [
+              {
+                "field": "deviceId",
+                "reason": "TOO_LONG"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "FR-013",
+      "name": "128-char deviceId with true -> 200",
+      "ok": true
+    }
+  ],
+  "exchanges": [
+    {
+      "label": "Q1 abnormalOnly=",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DM&abnormalOnly=",
+        "auth": "manager(QA_MANAGER_TOKEN)"
+      },
+      "status": 400,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "error": {
+          "code": "VALIDATION_FAILED",
+          "message": "输入不符合要求",
+          "fields": [
+            {
+              "field": "abnormalOnly",
+              "reason": "INVALID_VALUE"
+            }
+          ]
+        }
+      },
+      "at": "2026-12-10T08:27:25.789Z"
+    },
+    {
+      "label": "Q1 abnormalOnly",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DM&abnormalOnly",
+        "auth": "manager(QA_MANAGER_TOKEN)"
+      },
+      "status": 400,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "error": {
+          "code": "VALIDATION_FAILED",
+          "message": "输入不符合要求",
+          "fields": [
+            {
+              "field": "abnormalOnly",
+              "reason": "INVALID_VALUE"
+            }
+          ]
+        }
+      },
+      "at": "2026-12-10T08:27:25.790Z"
+    },
+    {
+      "label": "Q1 abnormalOnly=1",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DM&abnormalOnly=1",
+        "auth": "manager(QA_MANAGER_TOKEN)"
+      },
+      "status": 400,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "error": {
+          "code": "VALIDATION_FAILED",
+          "message": "输入不符合要求",
+          "fields": [
+            {
+              "field": "abnormalOnly",
+              "reason": "INVALID_VALUE"
+            }
+          ]
+        }
+      },
+      "at": "2026-12-10T08:27:25.792Z"
+    },
+    {
+      "label": "Q1 abnormalOnly=yes",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DM&abnormalOnly=yes",
+        "auth": "manager(QA_MANAGER_TOKEN)"
+      },
+      "status": 400,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "error": {
+          "code": "VALIDATION_FAILED",
+          "message": "输入不符合要求",
+          "fields": [
+            {
+              "field": "abnormalOnly",
+              "reason": "INVALID_VALUE"
+            }
+          ]
+        }
+      },
+      "at": "2026-12-10T08:27:25.793Z"
+    },
+    {
+      "label": "Q1 abnormalOnly=ture",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DM&abnormalOnly=ture",
+        "auth": "manager(QA_MANAGER_TOKEN)"
+      },
+      "status": 400,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "error": {
+          "code": "VALIDATION_FAILED",
+          "message": "输入不符合要求",
+          "fields": [
+            {
+              "field": "abnormalOnly",
+              "reason": "INVALID_VALUE"
+            }
+          ]
+        }
+      },
+      "at": "2026-12-10T08:27:25.795Z"
+    },
+    {
+      "label": "Q1 abnormalOnly=%20true",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DM&abnormalOnly=%20true",
+        "auth": "manager(QA_MANAGER_TOKEN)"
+      },
+      "status": 400,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "error": {
+          "code": "VALIDATION_FAILED",
+          "message": "输入不符合要求",
+          "fields": [
+            {
+              "field": "abnormalOnly",
+              "reason": "INVALID_VALUE"
+            }
+          ]
+        }
+      },
+      "at": "2026-12-10T08:27:25.796Z"
+    },
+    {
+      "label": "Q1 abnormalOnly=true%20",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DM&abnormalOnly=true%20",
+        "auth": "manager(QA_MANAGER_TOKEN)"
+      },
+      "status": 400,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "error": {
+          "code": "VALIDATION_FAILED",
+          "message": "输入不符合要求",
+          "fields": [
+            {
+              "field": "abnormalOnly",
+              "reason": "INVALID_VALUE"
+            }
+          ]
+        }
+      },
+      "at": "2026-12-10T08:27:25.798Z"
+    },
+    {
+      "label": "Q1 abnormalOnly=0",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DM&abnormalOnly=0",
+        "auth": "manager(QA_MANAGER_TOKEN)"
+      },
+      "status": 400,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "error": {
+          "code": "VALIDATION_FAILED",
+          "message": "输入不符合要求",
+          "fields": [
+            {
+              "field": "abnormalOnly",
+              "reason": "INVALID_VALUE"
+            }
+          ]
+        }
+      },
+      "at": "2026-12-10T08:27:25.799Z"
+    },
+    {
+      "label": "Q1 abnormalOnly=null",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DM&abnormalOnly=null",
+        "auth": "manager(QA_MANAGER_TOKEN)"
+      },
+      "status": 400,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "error": {
+          "code": "VALIDATION_FAILED",
+          "message": "输入不符合要求",
+          "fields": [
+            {
+              "field": "abnormalOnly",
+              "reason": "INVALID_VALUE"
+            }
+          ]
+        }
+      },
+      "at": "2026-12-10T08:27:25.801Z"
+    },
+    {
+      "label": "Q1 abnormalOnly=truee",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DM&abnormalOnly=truee",
+        "auth": "manager(QA_MANAGER_TOKEN)"
+      },
+      "status": 400,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "error": {
+          "code": "VALIDATION_FAILED",
+          "message": "输入不符合要求",
+          "fields": [
+            {
+              "field": "abnormalOnly",
+              "reason": "INVALID_VALUE"
+            }
+          ]
+        }
+      },
+      "at": "2026-12-10T08:27:25.802Z"
+    },
+    {
+      "label": "Q1 abnormalOnly=tru%C5%BFe",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DM&abnormalOnly=tru%C5%BFe",
+        "auth": "manager(QA_MANAGER_TOKEN)"
+      },
+      "status": 400,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "error": {
+          "code": "VALIDATION_FAILED",
+          "message": "输入不符合要求",
+          "fields": [
+            {
+              "field": "abnormalOnly",
+              "reason": "INVALID_VALUE"
+            }
+          ]
+        }
+      },
+      "at": "2026-12-10T08:27:25.804Z"
+    },
+    {
+      "label": "Q1 abnormalOnly=%C5%BFalse",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DM&abnormalOnly=%C5%BFalse",
+        "auth": "manager(QA_MANAGER_TOKEN)"
+      },
+      "status": 400,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "error": {
+          "code": "VALIDATION_FAILED",
+          "message": "输入不符合要求",
+          "fields": [
+            {
+              "field": "abnormalOnly",
+              "reason": "INVALID_VALUE"
+            }
+          ]
+        }
+      },
+      "at": "2026-12-10T08:27:25.806Z"
+    },
+    {
+      "label": "Q1 dup &abnormalOnly=true&abnormalOnly=true",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DM&abnormalOnly=true&abnormalOnly=true",
+        "auth": "manager(QA_MANAGER_TOKEN)"
+      },
+      "status": 400,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "error": {
+          "code": "VALIDATION_FAILED",
+          "message": "输入不符合要求",
+          "fields": [
+            {
+              "field": "abnormalOnly",
+              "reason": "MULTIPLE_VALUES"
+            }
+          ]
+        }
+      },
+      "at": "2026-12-10T08:27:25.807Z"
+    },
+    {
+      "label": "Q1 dup &abnormalOnly=true&abnormalOnly=false",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DM&abnormalOnly=true&abnormalOnly=false",
+        "auth": "manager(QA_MANAGER_TOKEN)"
+      },
+      "status": 400,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "error": {
+          "code": "VALIDATION_FAILED",
+          "message": "输入不符合要求",
+          "fields": [
+            {
+              "field": "abnormalOnly",
+              "reason": "MULTIPLE_VALUES"
+            }
+          ]
+        }
+      },
+      "at": "2026-12-10T08:27:25.809Z"
+    },
+    {
+      "label": "Q1 dup &abnormalOnly=yes&abnormalOnly",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=vtb53c63f9-DM&abnormalOnly=yes&abnormalOnly",
+        "auth": "manager(QA_MANAGER_TOKEN)"
+      },
+      "status": 400,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "error": {
+          "code": "VALIDATION_FAILED",
+          "message": "输入不符合要求",
+          "fields": [
+            {
+              "field": "abnormalOnly",
+              "reason": "MULTIPLE_VALUES"
+            }
+          ]
+        }
+      },
+      "at": "2026-12-10T08:27:25.810Z"
+    },
+    {
+      "label": "FR-011 /v1/inspection-records?abnormalOnly=yes",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?abnormalOnly=yes",
+        "auth": "manager(QA_MANAGER_TOKEN)"
+      },
+      "status": 400,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "error": {
+          "code": "VALIDATION_FAILED",
+          "message": "输入不符合要求",
+          "fields": [
+            {
+              "field": "deviceId",
+              "reason": "REQUIRED"
+            },
+            {
+              "field": "abnormalOnly",
+              "reason": "INVALID_VALUE"
+            }
+          ]
+        }
+      },
+      "at": "2026-12-10T08:27:25.812Z"
+    },
+    {
+      "label": "FR-011 /v1/inspection-records?deviceId=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx&abnormalOnly=1",
+        "auth": "manager(QA_MANAGER_TOKEN)"
+      },
+      "status": 400,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "error": {
+          "code": "VALIDATION_FAILED",
+          "message": "输入不符合要求",
+          "fields": [
+            {
+              "field": "deviceId",
+              "reason": "TOO_LONG"
+            },
+            {
+              "field": "abnormalOnly",
+              "reason": "INVALID_VALUE"
+            }
+          ]
+        }
+      },
+      "at": "2026-12-10T08:27:25.813Z"
+    },
+    {
+      "label": "FR-011 /v1/inspection-records?deviceId=a&deviceId=b&abnormalOnly=true&abnormalOnly=true",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=a&deviceId=b&abnormalOnly=true&abnormalOnly=true",
+        "auth": "manager(QA_MANAGER_TOKEN)"
+      },
+      "status": 400,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "error": {
+          "code": "VALIDATION_FAILED",
+          "message": "输入不符合要求",
+          "fields": [
+            {
+              "field": "deviceId",
+              "reason": "MULTIPLE_VALUES"
+            },
+            {
+              "field": "abnormalOnly",
+              "reason": "MULTIPLE_VALUES"
+            }
+          ]
+        }
+      },
+      "at": "2026-12-10T08:27:25.815Z"
+    },
+    {
+      "label": "FR-013 /v1/inspection-records?abnormalOnly=true",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?abnormalOnly=true",
+        "auth": "manager(QA_MANAGER_TOKEN)"
+      },
+      "status": 400,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "error": {
+          "code": "VALIDATION_FAILED",
+          "message": "输入不符合要求",
+          "fields": [
+            {
+              "field": "deviceId",
+              "reason": "REQUIRED"
+            }
+          ]
+        }
+      },
+      "at": "2026-12-10T08:27:25.816Z"
+    },
+    {
+      "label": "FR-013 /v1/inspection-records?deviceId=%20%20&abnormalOnly=true",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=%20%20&abnormalOnly=true",
+        "auth": "manager(QA_MANAGER_TOKEN)"
+      },
+      "status": 400,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "error": {
+          "code": "VALIDATION_FAILED",
+          "message": "输入不符合要求",
+          "fields": [
+            {
+              "field": "deviceId",
+              "reason": "REQUIRED"
+            }
+          ]
+        }
+      },
+      "at": "2026-12-10T08:27:25.818Z"
+    },
+    {
+      "label": "FR-013 /v1/inspection-records?deviceId=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx&abnormalOnly=true",
+        "auth": "manager(QA_MANAGER_TOKEN)"
+      },
+      "status": 400,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "error": {
+          "code": "VALIDATION_FAILED",
+          "message": "输入不符合要求",
+          "fields": [
+            {
+              "field": "deviceId",
+              "reason": "TOO_LONG"
+            }
+          ]
+        }
+      },
+      "at": "2026-12-10T08:27:25.819Z"
+    },
+    {
+      "label": "FR-013 deviceId 128 chars + true",
+      "request": {
+        "method": "GET",
+        "path": "/v1/inspection-records?deviceId=yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyvtb5&abnormalOnly=true",
+        "auth": "manager(QA_MANAGER_TOKEN)"
+      },
+      "status": 200,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "www-authenticate": null
+      },
+      "body": {
+        "deviceId": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyvtb5",
+        "records": []
+      },
+      "at": "2026-12-10T08:27:25.822Z"
+    }
+  ]
+}

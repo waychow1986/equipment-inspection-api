@@ -50,16 +50,30 @@ describe('OpenAPI document', () => {
     expect(get.summary).toContain('按设备查询历史巡检记录（list inspection records by device）');
     expect(get.security).toEqual([{ bearerAuth: [] }]);
     const params = get.parameters as Json[];
-    expect(params).toHaveLength(1);
+    expect(params).toHaveLength(2);
     expect(params[0]).toMatchObject({
       name: 'deviceId',
       in: 'query',
       required: true,
       schema: { type: 'string', minLength: 1, maxLength: 128 },
     });
+    // FR-016 / AC-07: the optional "abnormal only" parameter and its values
+    expect(params[1]).toMatchObject({
+      name: 'abnormalOnly',
+      in: 'query',
+      required: false,
+      schema: { type: 'string', enum: ['true', 'false'] },
+    });
+    const aoDesc = params[1]?.description as string;
+    expect(aoDesc).toContain('ABNORMAL');
+    expect(aoDesc).toContain('不区分大小写');
+    expect(aoDesc).toContain('400');
+    expect(aoDesc).toContain('重复');
     expect(JSON.stringify(params)).not.toMatch(/\$ref|oneOf|anyOf/);
     const responses = get.responses as Record<string, Json>;
     expect(Object.keys(responses).sort()).toEqual(['200', '400', '401', '403', '503']);
+    expect(responses['400']?.description).toContain('abnormalOnly');
+    expect(responses['200']?.description).toContain('abnormalOnly=true');
     const okSchema = ((responses['200']?.content as Json)['application/json'] as Json).schema as Json;
     expect(okSchema).toMatchObject({
       type: 'object',
@@ -69,6 +83,12 @@ describe('OpenAPI document', () => {
         records: { type: 'array', items: { $ref: '#/components/schemas/InspectionRecord' } },
       },
     });
+  });
+
+  it('lists abnormalOnly among the error fields', () => {
+    const error = ((doc.components as Json).schemas as Record<string, Json>).Error as Json;
+    const text = JSON.stringify(error);
+    expect(text).toContain('"enum":["deviceId","storeId","conclusion","note","body","abnormalOnly"]');
   });
 
   it('lists MULTIPLE_VALUES among the error reasons', () => {

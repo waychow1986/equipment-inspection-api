@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "stepId": "system-current",
+  "result": "done",
+  "summary": "分支上原本没有 .ai-delivery/system-current.md，已按代码新建，覆盖模块、技术栈与版本、命令、接口、数据模型、权限、配置、测试入口、依赖与部署、日志、约定，每条注明出处，并标出交付 002 新增的 abnormalOnly 查询选项、只看异常的查询语句、OpenAPI 描述、端到端用例与测试身份声明。",
+  "asks": [],
+  "outputs": [".ai-delivery/system-current.md"]
+}

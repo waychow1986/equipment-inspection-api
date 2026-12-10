@@ -75,10 +75,18 @@ export const openApiDocument = {
             description: '设备标识（只能出现一次）',
             schema: { type: 'string', minLength: 1, maxLength: 128 },
           },
+          {
+            name: 'abnormalOnly',
+            in: 'query',
+            required: false,
+            description:
+              '只看异常：true 只返回结论为 ABNORMAL（异常）的记录；不带或 false 返回全部记录。取值只接受 true / false（不区分大小写），只能出现一次；其他取值（含空值）或重复出现返回 400。',
+            schema: { type: 'string', enum: ['true', 'false'] },
+          },
         ],
         responses: {
           '200': {
-            description: '该设备的全部记录（从新到旧）',
+            description: '该设备的记录（从新到旧）；abnormalOnly=true 时只含结论为 ABNORMAL 的记录',
             content: {
               'application/json': {
                 schema: {
@@ -92,7 +100,7 @@ export const openApiDocument = {
               },
             },
           },
-          '400': errorResponse('输入不符合要求（VALIDATION_FAILED：deviceId 缺少、空白、过长或重复）'),
+          '400': errorResponse('输入不符合要求（VALIDATION_FAILED：deviceId 缺少、空白、过长或重复；abnormalOnly 取值不是 true/false 或重复）'),
           '401': errorResponse('未识别身份（UNAUTHENTICATED）'),
           '403': errorResponse('无权执行该操作（FORBIDDEN）'),
           '503': errorResponse('服务暂不可用（SERVICE_UNAVAILABLE）'),
@@ -162,7 +170,7 @@ export const openApiDocument = {
                   type: 'object',
                   required: ['field', 'reason'],
                   properties: {
-                    field: { type: 'string', enum: ['deviceId', 'storeId', 'conclusion', 'note', 'body'] },
+                    field: { type: 'string', enum: ['deviceId', 'storeId', 'conclusion', 'note', 'body', 'abnormalOnly'] },
                     reason: {
                       type: 'string',
                       enum: [

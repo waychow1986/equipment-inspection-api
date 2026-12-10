@@ -18,6 +18,18 @@ npm run test:functional             # 功能测试（启动真实进程 + 真实
 
 集成与功能测试缺少数据库变量时直接失败，不会跳过。
 
+端到端用例（零依赖，不需要 `npm ci` 与构建）对着已部署的服务执行，平台在部署到测试环境后运行：
+
+```bash
+export AIDH_SERVICE_INSPECTION_API_URL=https://<服务地址>      # 必需
+export AIDH_SECRET_QA_MANAGER_TOKEN=<管理人员测试令牌>         # 必需
+export AIDH_SECRET_QA_INSPECTOR_1_TOKEN=<巡检员测试令牌>       # 必需，用于造数与 403 用例
+export AIDH_SECRET_QA_INVALID_TOKEN=<未登记的令牌>             # 可选，未提供时随机生成
+node --test 'test/e2e/*.e2e.mjs'                              # 必须用文件 glob；传目录会找到 0 个用例
+```
+
+两个测试令牌的摘要须登记在服务的令牌清单中（角色分别为 manager、inspector）。用例每次以随机运行标记造数（记录只追加，不清理），缺少必需变量时失败并指出变量名。
+
 本地启动（令牌清单的生成方法见下文“运维说明”）：
 
 ```bash
@@ -30,7 +42,7 @@ INSPECTION_DB_SCHEMA=inspection_dev_$RANDOM PORT=8080 node dist/server.js
 | 方法与路径 | 身份 | 说明 |
 |---|---|---|
 | `POST /v1/inspection-records` | 巡检员令牌 | 提交一条巡检结果，字段 `deviceId`、`storeId`、`conclusion`（`NORMAL`/`ABNORMAL`）、可选 `note`；成功返回 201 与记录 |
-| `GET /v1/inspection-records?deviceId=<设备标识>` | 管理人员令牌 | 按设备查询历史记录（不需要门店条件），返回 200 `{"deviceId","records":[...]}`，按提交时间从新到旧；无记录时 `records` 为空列表。`deviceId` 缺少、空白、超过 128 字符或重复出现时 400 |
+| `GET /v1/inspection-records?deviceId=<设备标识>[&abnormalOnly=true\|false]` | 管理人员令牌 | 按设备查询历史记录（不需要门店条件），返回 200 `{"deviceId","records":[...]}`，按提交时间从新到旧；无记录时 `records` 为空列表。`deviceId` 缺少、空白、超过 128 字符或重复出现时 400。可选 `abnormalOnly`（只看异常）：`true` 只返回结论为 `ABNORMAL` 的记录，不带或 `false` 返回全部；取值 `true`/`false` 不区分大小写，其他取值（含空值）或重复出现时 400（`fields` 指明 `abnormalOnly`） |
 | `GET /healthz` | 无 | 数据库可用时 200 `{"status":"ok"}`，否则 503 |
 | `GET /openapi.json` | 无 | OpenAPI 3 接口描述 |
 
