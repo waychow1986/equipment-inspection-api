@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "stepId": "coding-plan",
+  "result": "done",
+  "summary": "写出编码计划：在 GET /v1/inspection-records 上增加可选参数 abnormalOnly（true/false 不区分大小写，其他取值或重复返回 400 并指明该项），以新的只读预备语句按 ABNORMAL 过滤，更新 /openapi.json；新增零依赖端到端用例对着测试环境执行，测试身份移入部署声明 testIdentities，原本机进程功能测试移到 integrationTests。",
+  "asks": [],
+  "outputs": [
+    ".ai-delivery/features/002-v1/plan.md",
+    ".ai-delivery/features/002-v1/runtime/deployment.json",
+    "docs/deployment.json",
+    "docs/dependencies.json"
+  ],
+  "narrowings": [],
+  "testChanges": [
+    "test/unit/openapi.test.ts"
+  ]
+}
