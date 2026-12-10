@@ -1,0 +1,12 @@
+{
+  "schemaVersion" : 2,
+  "cases" : [ {
+    "id" : "SMK-001",
+    "title" : "按设备查巡检记录只看异常（abnormalOnly）端到端",
+    "command" : "node --test 'test/e2e/*.e2e.mjs'",
+    "source" : {
+      "deliveryId" : "DLV-20261210-CDBD4FD9B0B6"
+    },
+    "lastSeconds" : null
+  } ]
+}
