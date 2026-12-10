@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "stepId": "ai-review",
+  "result": "done",
+  "summary": "首次代码审查：“只看异常”选项的实现与规格、编码计划一致，每条验收标准都有在实现改坏时会失败的测试，没有阻断问题；另提一个参数名大小写的产品问题交人决定。",
+  "asks": [],
+  "outputs": [
+    ".ai-delivery/features/002-v1/.state/results/NR-DLV-20261210-CDBD4FD9B0B6-0019.json"
+  ],
+  "review": {
+    "mode": "final",
+    "conclusion": "通过，没有阻断问题。生产代码只改了编码计划列出的四个文件（校验、仓储、路由、接口描述）和 README。字段级契约与计划第 3 节一致：abnormalOnly 只接受 true、false（不区分大小写，不去空白），空值和其他取值返回 INVALID_VALUE，重复出现返回 MULTIPLE_VALUES；deviceId 和 abnormalOnly 都不合要求时，两项按 deviceId 在前的顺序一起返回；401、403、400 的判定次序不变；过滤用新的预备语句，条件里的 'ABNORMAL' 是常量，不来自请求；不选时仍用原语句，原文没动。日志代码和白名单没有改，没有新增依赖、迁移或部署声明的改动；凭据都从注入的环境变量读取。已有测试只改了计划第 9 节点名的 openapi 测试（参数个数从 1 改为 2），没有放宽断言。验收标准与测试的核对：AC-01 和 AC-05 由集成测试“returns exactly the device abnormal records…”“does not return abnormal records of other devices”以及功能测试 AC-01 用例证明，去掉结论过滤或设备条件都会失败；AC-02 由集成测试“returns the same as before…”、功能测试 AC-02 用例和原有 query 功能测试证明；AC-03 由集成测试“orders abnormal records with identical submission times…”证明，它对同一提交时间按插入先后的顺序做逐条比较；AC-04 由集成测试和功能测试的空列表用例证明；AC-06 由单元测试和功能测试“先于取值检查”的 401、403 用例证明；AC-07 由 openapi 单元测试和功能测试 AC-07 用例证明；AC-08 在测试环境读不到日志，由功能测试 AC-08 用例在真实进程的全部输出中检索令牌、记录内容和 abnormalOnly 原始取值，结果为零命中。Q1 的拒绝行为也有单元测试和功能测试做完整的 400 响应体比较。新写的端到端用例从环境变量读取地址和令牌，用随机运行标记自己造数，可以重复执行；因为记录只追加，造出的数据不清理，这一点计划第 4 节和实现报告都写了；运行命令写在 functionalTests 中。没有界面，不需要截图。",
+    "items": [],
+    "findings": [
+      {
+        "ownerStep": "implement",
+        "title": "参数名大小写写错时会悄悄返回全部记录",
+        "text": "产品问题，交人决定：规格把参数名定为 abnormalOnly（假设 S1），又规定其他查询参数一律忽略（FR-015），所以参数名只有大小写不同的写法也会被忽略，例如 abnormalonly=true 或 AbnormalOnly=true。触发条件：调用方把参数名的大小写写错。损害：服务返回 200 和该设备的全部记录，店长可能以为看到的只是异常记录，这正是 Q1 的回答要避免的情形，只是错在参数名上，不在取值上。实现与规格一致，单元测试和功能测试也明确断言了这种写法会被忽略；编码计划风险 R3 已经把这一点交给技术负责人。建议由产品负责人决定：是否对大小写不同的同名参数也返回 400，或者把它识别为 abnormalOnly。",
+        "blocking": false,
+        "severity": "observation"
+      },
+      {
+        "ownerStep": "implement",
+        "title": "测试环境日志不含记录内容只能间接证明",
+        "text": "AC-08 在测试环境上读不到服务日志，端到端用例无法观察。现在的证据来自本机真实进程加真实数据库的功能测试 AC-08 用例，以及单元测试中的日志检索。日志代码本次没有改，风险低；这里只说明证据的来源，不要求修改。",
+        "blocking": false,
+        "severity": "observation"
+      }
+    ]
+  }
+}
