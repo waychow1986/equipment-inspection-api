@@ -1,0 +1,10 @@
+{
+  "deliveryId": "DLV-20261218-409D41CA98E3",
+  "title": "第 63 窗口规则包核对（建后即取消）",
+  "requirement": "巡检员提交巡检结果时可以附一句备注。这是部署后核对规则包用的交付，建好后立即取消。",
+  "note": "巡检员提交巡检结果时可以附一句备注。这是部署后核对规则包用的交付，建好后立即取消。",
+  "materials": [ ],
+  "scope": null,
+  "changeRequest": null,
+  "requestedBy": "admin"
+}
