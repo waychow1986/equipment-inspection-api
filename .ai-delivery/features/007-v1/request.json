@@ -1,0 +1,10 @@
+{
+  "deliveryId": "DLV-20261220-3BF3802A3763",
+  "title": "第 72 窗口部署后核对（第一步派发后即取消）",
+  "requirement": "巡检员提交巡检结果时可以附一句备注。这是部署后核对新 Runner 派发会话用的交付，第一步派发后即取消。",
+  "note": "巡检员提交巡检结果时可以附一句备注。这是部署后核对新 Runner 派发会话用的交付，第一步派发后即取消。",
+  "materials": [ ],
+  "scope": null,
+  "changeRequest": null,
+  "requestedBy": "admin"
+}
