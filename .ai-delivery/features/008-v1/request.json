@@ -1,0 +1,10 @@
+{
+  "deliveryId": "DLV-20261221-9CC15B68CE47",
+  "title": "第 74 窗口部署后核对（建好即取消）",
+  "requirement": "巡检员提交巡检结果时可以附一句备注。这是部署后核对新交付规则包用的交付，建好即取消。",
+  "note": "巡检员提交巡检结果时可以附一句备注。这是部署后核对新交付规则包用的交付，建好即取消。",
+  "materials": [ ],
+  "scope": null,
+  "changeRequest": null,
+  "requestedBy": "admin"
+}
